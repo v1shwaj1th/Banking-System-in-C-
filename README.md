@@ -38,14 +38,22 @@ This project demonstrates **OOP, inheritance, polymorphism, exception handling, 
 ---
 
 ## 📂 Project Structure
-
+```
 📁 Banking-System
 │
-├── Account.h / Account.cpp
-├── SavingsAccount.h / SavingsAccount.cpp
-├── CheckingAccount.h / CheckingAccount.cpp
+├── Account.h
+├── Account.cpp
+│
+├── SavingsAccount.h
+├── SavingsAccount.cpp
+│
+├── CheckingAccount.h
+├── CheckingAccount.cpp
+│
 ├── Money.h
+│
 └── main.cpp
+```
 
 
 ## 🛠 Build Instructions (Windows / Linux / macOS)
