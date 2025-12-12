@@ -1,0 +1,12 @@
+# VS Code settings
+.vscode/
+
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.pdb
+
+# Backup / temporary files
+*.log
+*.tmp
