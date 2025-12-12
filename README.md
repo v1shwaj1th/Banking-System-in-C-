@@ -60,17 +60,22 @@ This project demonstrates **OOP, inheritance, polymorphism, exception handling, 
 
 ### **Compile**
 Open a terminal inside the project folder:
+```
 g++ *.cpp -o bank
-
+```
 
 Run program
+```
 ./bank      # or bank.exe on Windows
+```
 
 Run with:
+```
 Get-Content input.txt | ./bank.exe
-
+```
 
 Or bash/cmd:
+```
 ./bank < input.txt
-
+```
 
